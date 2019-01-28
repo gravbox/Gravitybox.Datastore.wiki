@@ -1,0 +1,1 @@
+A limited number of schema changes can be made. While a schema should stay static, there are times when minor modification need to be made. The upgrade functionality includes changing string sizes, some data type, and flipping a field to dimension and vice versa. One can also add and remove fields as necessary. Also some data types can be changed.
